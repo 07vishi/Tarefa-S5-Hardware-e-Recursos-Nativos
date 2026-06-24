@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "LoginApp",
+    "slug": "loginapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "loginapp",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vishwa.loginapp",
+      "infoPlist": {
+        "NSCameraUsageDescription": "LoginApp uses your camera to update your profile picture.",
+        "NSPhotoLibraryUsageDescription": "LoginApp uses your gallery to choose a profile picture.",
+        "NSLocationWhenInUseUsageDescription": "LoginApp uses your location to show your current address."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#E6F4FE"
+      },
+      "package": "com.vishwa.loginapp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image-picker",
+      "expo-location"
+    ]
+  }
+}
